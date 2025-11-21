@@ -15,3 +15,9 @@ pipeline {
     always { echo 'Pipeline Completed' }
   }
 }
+post {
+always {
+echo 'Pipeline Completed'
+}
+
+}
